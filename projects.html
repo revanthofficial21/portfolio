@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — Morla Revanth Kumar</title>
+<meta name="description" content="SharPoint, a real-time student collaboration platform in React and Firebase, and Home Tutor Finder, a Spring Boot and MySQL backend.">
+<meta name="author" content="Morla Revanth Kumar">
+<meta property="og:title" content="Projects — Morla Revanth Kumar">
+<meta property="og:description" content="SharPoint, a real-time student collaboration platform in React and Firebase, and Home Tutor Finder, a Spring Boot and MySQL backend.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23CCFF00'/%3E%3Ctext x='50' y='68' font-size='46' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='%2308080A'%3EM%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="projects">
+<div class="cursor" aria-hidden="true"></div>
+<div class="aura" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html" aria-label="Morla Revanth Kumar — home">
+      <span class="brand-mark">MRK</span>
+      <span class="brand-dot" aria-hidden="true"></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="about.html" data-nav="about">About</a>
+      <a href="skills.html" data-nav="skills">Skills</a>
+      <a href="projects.html" data-nav="projects">Projects</a>
+      <a href="experience.html" data-nav="experience">Experience</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="contact.html">Let's talk</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Projects</span>
+      <h1>Built, broken,<br><span class="grad">rebuilt, shipped.</span></h1>
+      <p class="lead">Two applications, deliberately on different stacks &mdash; one front-end heavy with real-time Firebase, one backend heavy with Spring Boot and MySQL.</p>
+    </div>
+  </section>
+
+  <section class="section tight" id="sharpoint">
+    <div class="wrap">
+      <div class="case">
+        <div class="case-visual reveal">
+          <span class="glyph">SP</span>
+          <span class="corner">SharPoint &middot; 2024</span>
+        </div>
+        <div class="reveal" data-d="1">
+          <span class="mono" style="color:var(--accent)">01 &middot; Full stack &middot; 2024</span>
+          <h3 style="margin-top:14px">SharPoint</h3>
+          <p style="color:var(--muted)">Students find out about internships, hackathons and scholarships through scattered group chats &mdash; and the message is gone in a day. SharPoint puts all of it on one dashboard where students post opportunities, connect with each other and talk in real time.</p>
+
+          <div class="case-block">
+            <h5>What I built</h5>
+            <ul>
+              <li>A full-stack collaboration platform with an interactive dashboard for sharing opportunities.</li>
+              <li>Responsive React.js interfaces that hold up on both desktop and mobile.</li>
+              <li>Real-time chat and opportunity sharing powered by Firebase.</li>
+              <li>Firebase Authentication for registration and sign-in.</li>
+              <li>Live data synchronisation through Firebase cloud services, so the dashboard updates without a refresh.</li>
+              <li>Gamification touches to raise engagement and repeat use.</li>
+            </ul>
+          </div>
+
+          <div class="case-block">
+            <h5>Stack</h5>
+            <div class="tags"><span class="tag accent">React.js</span><span class="tag">JavaScript</span><span class="tag">Firebase</span><span class="tag">Firebase Auth</span><span class="tag">Realtime DB</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="divider"></div></div>
+
+  <section class="section tight" id="tutor">
+    <div class="wrap">
+      <div class="case">
+        <div class="case-visual reveal" style="background:radial-gradient(120% 120% at 20% 80%,rgba(204,255,0,.26),transparent 58%),radial-gradient(120% 120% at 80% 15%,rgba(255,92,122,.28),transparent 55%),#101015">
+          <span class="glyph">HT</span>
+          <span class="corner">Home Tutor Finder &middot; 2025</span>
+        </div>
+        <div class="reveal" data-d="1">
+          <span class="mono" style="color:var(--accent)">02 &middot; Backend &middot; 2025</span>
+          <h3 style="margin-top:14px">Home Tutor Finder</h3>
+          <p style="color:var(--muted)">A backend for connecting students with home tutors: tutors register, students enrol, and search returns the right match quickly. The whole thing is a Java and Spring Boot service over a relational MySQL database, exposed as REST APIs.</p>
+
+          <div class="case-block">
+            <h5>What I built</h5>
+            <ul>
+              <li>RESTful backend services in Spring Boot covering tutor registration, student enrolment and tutor search.</li>
+              <li>A relational MySQL schema designed around how students and tutors actually relate to each other.</li>
+              <li>REST APIs for user management, tutor operations and application data retrieval.</li>
+              <li>SQL queries for CRUD operations and database-driven search.</li>
+              <li>Improved query and retrieval behaviour so tutor search stays responsive as records grow.</li>
+            </ul>
+          </div>
+
+          <div class="case-block">
+            <h5>Stack</h5>
+            <div class="tags"><span class="tag accent">Java</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">REST API</span><span class="tag">SQL</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">What these taught me</span>
+        <h2>Design decisions<br>that stuck.</h2>
+      </div>
+      <div class="grid-3" style="margin-top:44px">
+        <article class="card reveal">
+          <h3 style="font-size:1.2rem;margin-bottom:10px">Schema first</h3>
+          <p style="color:var(--muted);font-size:14.5px;margin:0">Getting the tables right before writing queries saved more time than any amount of optimising afterwards.</p>
+        </article>
+        <article class="card reveal" data-d="1">
+          <h3 style="font-size:1.2rem;margin-bottom:10px">APIs are a contract</h3>
+          <p style="color:var(--muted);font-size:14.5px;margin:0">Naming and shaping endpoints from the consumer's side makes the front end noticeably simpler to build.</p>
+        </article>
+        <article class="card reveal" data-d="2">
+          <h3 style="font-size:1.2rem;margin-bottom:10px">Real time is a feature</h3>
+          <p style="color:var(--muted);font-size:14.5px;margin:0">Live updates change how an app feels. Firebase made that possible without writing a socket layer.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tight">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <h2>Code, if you want to read it.</h2>
+        <p>Both projects and everything else live on GitHub. Happy to walk through any part of them.</p>
+        <div style="margin-top:28px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+          <a class="btn btn-primary" href="https://github.com/revanthofficial21" target="_blank" rel="noopener">Visit GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="contact.html">Talk to me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>&copy; <span id="year">2026</span> Morla Revanth Kumar &middot; Built with vanilla HTML, CSS &amp; JavaScript.</p>
+    <div class="footer-links">
+      <a href="https://github.com/revanthofficial21" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/revanth-kumar-679b89340" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:revanthofficial21@gmail.com">Email</a>
+      <a href="assets/revanth-resume.pdf" download>R&eacute;sum&eacute;</a>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
