@@ -44,18 +44,18 @@
     <div class="wrap">
       <span class="pill reveal"><i></i>Projects</span>
       <h1 class="reveal" data-d="1">Built, measured,<br><span class="grad">then rebuilt</span></h1>
-      <p class="lead reveal" data-d="2">Five projects, deliberately on different stacks and different problems: a live product, a real-time audio system, a test-infrastructure capstone, an IoT rule engine, and a Spring Boot backend.</p>
+      <p class="lead reveal" data-d="2">Five projects on deliberately different stacks and problems: a live product, a real-time audio system, a test-infrastructure capstone, an IoT rule engine, and a Spring Boot backend.</p>
     </div>
   </section>
 
   <section class="section tight">
     <div class="wrap">
       <div class="case" id="sharpoint">
-        <div class="case-media reveal"><img src="assets/img/work-sharpoint.jpg" width="1000" height="587" alt="shaRPoint screenshot" loading="lazy"><span class="badge">shaRPoint &middot; 2025 - 26</span></div>
+        <div class="case-media reveal"><img src="assets/img/work-sharpoint.jpg" width="1000" height="587" alt="shaRPoint screenshot" loading="lazy"><span class="badge">shaRPoint &middot; 2025&ndash;26</span></div>
         <div class="reveal" data-d="1">
           <div class="case-meta"><span class="status live">Live</span><span class="mono">2025 &ndash; 26</span></div>
           <h2>shaRPoint</h2>
-          <p>An AI-powered student collaboration and academic management platform for students, teachers and administrators &mdash; realtime messaging, notifications, global search and an AI assistant on top of Supabase.</p>
+          <p>An AI-powered student collaboration and academic management platform for students, teachers and administrators &mdash; real-time messaging, notifications, global search and an AI assistant on top of Supabase.</p>
           <div class="case-block">
             <h3>What I built</h3>
             <ul><li>Three role-scoped experiences &mdash; student, teacher and admin &mdash; served from one React + TypeScript codebase.</li><li>Realtime messaging, notifications and global search built on Supabase, with row-level security as the access model.</li><li>An AI assistant layered onto the student experience.</li><li>113 automated tests, a typecheck-clean build and an accessibility pass.</li><li>An RLS verification suite that passes 14 of 14 assertions against the live database &mdash; the security model is measured, not assumed.</li><li>Seven migrations applied and verified; every route resolves to a real page, with a test that fails if one is ever wired to a stub.</li></ul>
@@ -81,7 +81,7 @@
           <p>A spatial voice office you walk through in the browser. You hear the people near you and nothing else &mdash; audio fades with distance, pans with direction, and muffles when furniture sits between two avatars.</p>
           <div class="case-block">
             <h3>What I built</h3>
-            <ul><li>A 1000 &times; 600 canvas world with WASD and click-to-walk movement, furniture collision and labelled zones.</li><li>Proximity with hysteresis &mdash; connect at the listening radius, disconnect at 1.15&times; it &mdash; so standing on the boundary never tears a call down and rebuilds it.</li><li>MongoDB <code>2d</code> geospatial index and <code>$near</code>: one query per move instead of a loop, capped at the eight nearest peers.</li><li>WebRTC peer connections with offer/answer and ICE buffering, feeding distance attenuation and stereo panning in a single mixer loop.</li><li>Sound occlusion: furniture between two avatars drops gain to 35% and closes a low-pass to 800 Hz, decided by a Liang&ndash;Barsky segment-versus-rectangle test.</li><li>Rooms scope who you can hear; per-listener radius is adjustable from 50 to 200 px.</li></ul>
+            <ul><li>A 1000 &times; 600 canvas world with WASD and click-to-walk movement, furniture collision and labelled zones.</li><li>Proximity with hysteresis &mdash; connect at the listening radius, disconnect at 1.15&times; it &mdash; so standing on the boundary doesn't tear the call down and rebuild it.</li><li>MongoDB <code>2d</code> geospatial index and <code>$near</code>: one query per move instead of a loop, capped at the eight nearest peers.</li><li>WebRTC peer connections with offer/answer and ICE buffering, feeding distance attenuation and stereo panning in a single mixer loop.</li><li>Sound occlusion: furniture between two avatars drops gain to 35% and closes a low-pass to 800 Hz, decided by a Liang&ndash;Barsky segment-versus-rectangle test.</li><li>Rooms scope who you can hear; per-listener radius is adjustable from 50 to 200 px.</li></ul>
           </div>
           <div class="metrics"><div class="metric"><b>8</b><small>peers max</small></div><div class="metric"><b>50&ndash;200</b><small>px radius</small></div><div class="metric"><b>35%</b><small>gain when occluded</small></div></div>
           <div class="case-block">
@@ -127,7 +127,7 @@
             <h3>What I built</h3>
             <ul><li>A node-based canvas where sensor sources, processing operations, threshold conditions and alert actions are wired together.</li><li>Rule changes happen in the interface rather than in a redeploy &mdash; the problem the project exists to solve.</li><li>MongoDB time-series collections for high-frequency telemetry, with RxJS streams for rule evaluation.</li><li>Moving averages, mathematical operations and threshold conditions as first-class nodes on the canvas.</li></ul>
           </div>
-          <div class="metrics"><div class="metric"><b>0</b><small>code changes per rule</small></div><div class="metric"><b>TS</b><small>time-series store</small></div><div class="metric"><b>Live</b><small>telemetry view</small></div></div>
+          <div class="metrics"><div class="metric"><b>0</b><small>code changes per rule</small></div><div class="metric"><b>RxJS</b><small>stream-based rules</small></div><div class="metric"><b>Live</b><small>telemetry preview</small></div></div>
           <div class="case-block">
             <h3>Stack</h3>
             <div class="tags"><span class="tag hot">React</span><span class="tag hot">React Flow</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">RxJS</span></div>
@@ -149,7 +149,7 @@
             <h3>What I built</h3>
             <ul><li>RESTful backend services for tutor registration, student enrolment and tutor search.</li><li>A relational MySQL schema designed around how students and tutors actually relate to each other.</li><li>REST APIs for user management, tutor operations and application data retrieval.</li><li>SQL queries for CRUD operations and database-driven search.</li><li>Improved query and retrieval behaviour so tutor search stays responsive as records grow.</li></ul>
           </div>
-          <div class="metrics"><div class="metric"><b>4</b><small>REST resources</small></div><div class="metric"><b>CRUD</b><small>full coverage</small></div><div class="metric"><b>1</b><small>relational schema</small></div></div>
+          <div class="metrics"><div class="metric"><b>4</b><small>REST resources</small></div><div class="metric"><b>CRUD</b><small>full coverage</small></div><div class="metric"><b>MySQL</b><small>relational schema</small></div></div>
           <div class="case-block">
             <h3>Stack</h3>
             <div class="tags"><span class="tag hot">Java</span><span class="tag hot">Spring Boot</span><span class="tag">MySQL</span><span class="tag">REST API</span></div>
@@ -163,29 +163,19 @@
   <section class="section tight">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="pill"><i></i>Also in the drawer</span>
-        <h2>Smaller things</h2>
+        <span class="pill"><i></i>Also built</span>
+        <h2>Two smaller builds</h2>
       </div>
       <div class="side-scroll">
         <article class="side-card reveal">
           <h3>shaRPoint (first build)</h3>
-          <p>A React and Firebase version of the student platform &mdash; real-time chat, authentication and gamification. Superseded by the Supabase rebuild.</p>
+          <p>A React and Firebase version of the student platform &mdash; real-time chat, authentication and gamification. Superseded by the Supabase rebuild above.</p>
           <div class="tags"><span class="tag">React</span><span class="tag">Firebase</span></div>
         </article>
         <article class="side-card reveal" data-d="1">
-          <h3>Home Tutor Finder</h3>
-          <p>Spring Boot and MySQL REST backend for tutor registration, student enrolment and search.</p>
-          <div class="tags"><span class="tag">Java</span><span class="tag">MySQL</span></div>
-        </article>
-        <article class="side-card reveal" data-d="2">
-          <h3>NexusFlow</h3>
-          <p>Visual IoT pipeline builder &mdash; drag sensor sources and rules onto a canvas instead of redeploying code.</p>
-          <div class="tags"><span class="tag">React Flow</span><span class="tag">RxJS</span></div>
-        </article>
-        <article class="side-card reveal" data-d="3">
-          <h3>Test harness work</h3>
-          <p>Playwright and Selenium harnesses, negative tests and a diagnosis rubric for flaky end-to-end runs.</p>
-          <div class="tags"><span class="tag">Playwright</span><span class="tag">AWS</span></div>
+          <h3>This portfolio</h3>
+          <p>Hand-written HTML, CSS and vanilla JavaScript with no framework, no build step and no dependencies &mdash; the page you are reading.</p>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
         </article>
       </div>
     </div>
