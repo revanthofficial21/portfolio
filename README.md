@@ -1,27 +1,30 @@
 # Portfolio — Morla Revanth Kumar
 
-Personal portfolio site for a software engineer working across backend, full-stack and product engineering.
-
-Built with hand-written HTML, CSS and vanilla JavaScript — no framework, no build step, no dependencies.
+Personal portfolio for a software engineer working across backend, full-stack and product engineering.
+Hand-written HTML, CSS and vanilla JavaScript — no framework, no build step, no dependencies.
 
 ## Pages
 
 | File | Contents |
 |---|---|
-| `index.html` | Hero, what I do, featured projects, stats |
-| `about.html` | Background, at-a-glance, education timeline, certifications |
-| `skills.html` | Grouped stack and how a request travels through it |
-| `projects.html` | Case studies: SharPoint, Home Tutor Finder |
+| `index.html` | Hero, stat strip, toolkit, featured work, process, testimonials, CTA |
+| `about.html` | Story, at-a-glance panel, education timeline, certifications |
+| `skills.html` | Grouped stack, capabilities, full toolkit |
+| `projects.html` | Five case studies + smaller projects strip |
 | `experience.html` | Timeline of projects, education and credentials |
 | `contact.html` | Email, phone, LinkedIn, GitHub, résumé download |
 
+## Featured projects
+
+- **shaRPoint** — AI student collaboration platform. React, TypeScript, Supabase. [Live](https://sharpoint.vercel.app)
+- **ProxiSpeak** — spatial voice office. React, WebRTC, Web Audio API, Socket.IO, MongoDB.
+- **Deterministic Cross-Browser E2E Test Automation** — flakiness 50% → 0% under three controlled conditions. Node, Playwright, Selenium, AWS, Terraform.
+- **NexusFlow** — visual IoT telemetry and rule engine. React Flow, RxJS, MongoDB time-series.
+- **Home Tutor Finder** — Spring Boot and MySQL REST backend.
+
 ## Stack
 
-- **Languages:** Java, JavaScript, SQL, C
-- **Frontend:** React.js, HTML, CSS
-- **Backend:** Spring Boot, REST APIs
-- **Databases:** MySQL, Firebase
-- **Tools:** Git, GitHub, Postman
+Java · Spring Boot · React · TypeScript · Node.js · Express · MySQL · MongoDB · Supabase · Firebase · WebRTC · Playwright
 
 ## Run locally
 
@@ -30,10 +33,6 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>.
-
-## Deploy
-
-Static site — serve the repository root. Works on GitHub Pages, Netlify or Vercel with no configuration.
 
 ## Structure
 
@@ -48,8 +47,14 @@ Static site — serve the repository root. Works on GitHub Pages, Netlify or Ver
 └── assets
     ├── css/style.css
     ├── js/main.js
+    ├── img/            # project screenshots
     └── revanth-resume.pdf
 ```
+
+## Notes
+
+- Testimonial cards on the home page are placeholders awaiting real quotes.
+- Deploy: static site, serve the repository root. Works on GitHub Pages, Netlify or Vercel unchanged.
 
 ## Contact
 
