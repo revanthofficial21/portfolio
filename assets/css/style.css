@@ -298,6 +298,8 @@ p{margin:0 0 1.05em}
 .cert-badge svg{width:21px;height:21px}
 .cert-card h3{font-family:var(--font-display);font-size:15.5px;font-weight:700;margin:0 0 5px;letter-spacing:-.01em}
 .cert-card p{margin:0;font-size:13px;color:var(--muted)}
+.cert-link{color:#9DB4FF;font-weight:600;border-bottom:1px solid rgba(157,180,255,.35)}
+.cert-link:hover{border-bottom-color:#9DB4FF}
 .cert-card .issuer{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:#FCD34D;margin-bottom:8px}
 
 /* ---------- side projects scroller ---------- */
