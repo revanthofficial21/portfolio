@@ -19,6 +19,15 @@
       if (e.target.tagName === 'A') {
         burger.classList.remove('open');
         links.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && links.classList.contains('open')) {
+        burger.classList.remove('open');
+        links.classList.remove('open');
+        burger.setAttribute('aria-expanded', 'false');
+        burger.focus();
       }
     });
   }
