@@ -34,7 +34,10 @@
 
   var page = document.body.getAttribute('data-page');
   document.querySelectorAll('.nav-links a').forEach(function (a) {
-    if (a.getAttribute('data-nav') === page) a.classList.add('active');
+    if (a.getAttribute('data-nav') === page) {
+      a.classList.add('active');
+      a.setAttribute('aria-current', 'page');
+    }
   });
 
   var items = document.querySelectorAll('.reveal');

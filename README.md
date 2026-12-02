@@ -52,12 +52,29 @@ Then open <http://localhost:8000>.
     └── revanth-resume.pdf
 ```
 
+## Deploy on Vercel
+
+1. **Add New → Project**, import this repository.
+2. Framework preset: **Other**. Build command: leave empty. Output directory: leave empty (root).
+3. Deploy.
+
+`vercel.json` in the repository root configures the rest:
+
+- long-lived immutable caching for `assets/img`, `assets/css` and `assets/js`
+- `must-revalidate` for HTML and the résumé PDF, so updates appear immediately
+- `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy` on every response
+- `cleanUrls` off, so the `.html` links inside the site resolve directly with no redirects
+
+`404.html` is picked up automatically as the not-found page. `robots.txt` allows all crawlers.
+
 ## Notes
 
 - Testimonial cards on the home page are placeholders awaiting real quotes.
 - Layout checked at 320, 390, 768 and 1440 px with no horizontal overflow; mobile menu closes on link click and on Escape.
 - Pages render fully with JavaScript disabled — reveals and the mobile nav degrade gracefully.
-- `404.html` gives unknown addresses the site's own page instead of the GitHub default.
+- `404.html` gives unknown addresses the site's own page instead of the host's default.
+- Keyboard users get a skip-to-content link; the active nav item carries `aria-current="page"`.
+- Project images declare width and height, so nothing shifts while they load.
 - Deploy: static site, serve the repository root. Works on GitHub Pages, Netlify or Vercel unchanged.
 
 ## Contact
