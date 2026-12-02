@@ -13,6 +13,7 @@ Hand-written HTML, CSS and vanilla JavaScript — no framework, no build step, n
 | `projects.html` | Five case studies + smaller projects strip |
 | `experience.html` | Timeline of projects, education and credentials |
 | `contact.html` | Email, phone, LinkedIn, GitHub, résumé download |
+| `404.html` | Not-found page with links back into the site |
 
 ## Featured projects
 
@@ -54,7 +55,9 @@ Then open <http://localhost:8000>.
 ## Notes
 
 - Testimonial cards on the home page are placeholders awaiting real quotes.
-- Layout checked at 320, 390, 768, 1024 and 1440 px; mobile menu closes on link click and on Escape.
+- Layout checked at 320, 390, 768 and 1440 px with no horizontal overflow; mobile menu closes on link click and on Escape.
+- Pages render fully with JavaScript disabled — reveals and the mobile nav degrade gracefully.
+- `404.html` gives unknown addresses the site's own page instead of the GitHub default.
 - Deploy: static site, serve the repository root. Works on GitHub Pages, Netlify or Vercel unchanged.
 
 ## Contact

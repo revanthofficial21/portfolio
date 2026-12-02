@@ -9,12 +9,15 @@
 <meta property="og:title" content="Projects — Morla Revanth Kumar">
 <meta property="og:description" content="Five projects: shaRPoint, ProxiSpeak, deterministic E2E test automation, NexusFlow and Home Tutor Finder.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://raw.githubusercontent.com/revanthofficial21/portfolio/main/assets/img/work-sharpoint.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05070E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234C6FFF'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-size='44' font-family='sans-serif' font-weight='800' text-anchor='middle' fill='white'%3EM%3C/text%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body data-page="projects">
 <header class="nav" id="nav">
@@ -50,15 +53,15 @@
         <div class="case-media reveal"><img src="assets/img/work-sharpoint.jpg" alt="shaRPoint screenshot" loading="lazy"><span class="badge">shaRPoint &middot; 2025 - 26</span></div>
         <div class="reveal" data-d="1">
           <div class="case-meta"><span class="status live">Live</span><span class="mono">2025 &ndash; 26</span></div>
-          <h3>shaRPoint</h3>
+          <h2>shaRPoint</h2>
           <p>An AI-powered student collaboration and academic management platform for students, teachers and administrators &mdash; realtime messaging, notifications, global search and an AI assistant on top of Supabase.</p>
           <div class="case-block">
-            <h5>What I built</h5>
+            <h3>What I built</h3>
             <ul><li>Three role-scoped experiences &mdash; student, teacher and admin &mdash; served from one React + TypeScript codebase.</li><li>Realtime messaging, notifications and global search built on Supabase, with row-level security as the access model.</li><li>An AI assistant layered onto the student experience.</li><li>113 automated tests, a typecheck-clean build and an accessibility pass.</li><li>An RLS verification suite that passes 14 of 14 assertions against the live database &mdash; the security model is measured, not assumed.</li><li>Seven migrations applied and verified; every route resolves to a real page, with a test that fails if one is ever wired to a stub.</li></ul>
           </div>
           <div class="metrics"><div class="metric"><b>113</b><small>tests passing</small></div><div class="metric"><b>14/14</b><small>RLS assertions</small></div><div class="metric"><b>7</b><small>migrations applied</small></div></div>
           <div class="case-block">
-            <h5>Stack</h5>
+            <h3>Stack</h3>
             <div class="tags"><span class="tag hot">React</span><span class="tag hot">TypeScript</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span></div>
           </div>
           
@@ -73,15 +76,15 @@
         <div class="case-media reveal"><img src="assets/img/case-proxspeak.jpg" alt="ProxiSpeak screenshot" loading="lazy"><span class="badge">ProxiSpeak &middot; 2026</span></div>
         <div class="reveal" data-d="1">
           <div class="case-meta"><span class="status ">Built</span><span class="mono">2026</span></div>
-          <h3>ProxiSpeak</h3>
+          <h2>ProxiSpeak</h2>
           <p>A spatial voice office you walk through in the browser. You hear the people near you and nothing else &mdash; audio fades with distance, pans with direction, and muffles when furniture sits between two avatars.</p>
           <div class="case-block">
-            <h5>What I built</h5>
+            <h3>What I built</h3>
             <ul><li>A 1000 &times; 600 canvas world with WASD and click-to-walk movement, furniture collision and labelled zones.</li><li>Proximity with hysteresis &mdash; connect at the listening radius, disconnect at 1.15&times; it &mdash; so standing on the boundary never tears a call down and rebuilds it.</li><li>MongoDB <code>2d</code> geospatial index and <code>$near</code>: one query per move instead of a loop, capped at the eight nearest peers.</li><li>WebRTC peer connections with offer/answer and ICE buffering, feeding distance attenuation and stereo panning in a single mixer loop.</li><li>Sound occlusion: furniture between two avatars drops gain to 35% and closes a low-pass to 800 Hz, decided by a Liang&ndash;Barsky segment-versus-rectangle test.</li><li>Rooms scope who you can hear; per-listener radius is adjustable from 50 to 200 px.</li></ul>
           </div>
           <div class="metrics"><div class="metric"><b>8</b><small>peers max</small></div><div class="metric"><b>50&ndash;200</b><small>px radius</small></div><div class="metric"><b>35%</b><small>gain when occluded</small></div></div>
           <div class="case-block">
-            <h5>Stack</h5>
+            <h3>Stack</h3>
             <div class="tags"><span class="tag hot">React</span><span class="tag hot">WebRTC</span><span class="tag">Web Audio API</span><span class="tag">Socket.IO</span><span class="tag">MongoDB</span></div>
           </div>
           
@@ -95,15 +98,15 @@
         <div class="case-media tall reveal"><img src="assets/img/case-e2e.jpg" alt="Deterministic E2E Test Automation screenshot" loading="lazy"><span class="badge">Deterministic E2E Test Automation &middot; 2026</span></div>
         <div class="reveal" data-d="1">
           <div class="case-meta"><span class="status live">Measured</span><span class="mono">2026</span></div>
-          <h3>Deterministic E2E Test Automation</h3>
+          <h2>Deterministic E2E Test Automation</h2>
           <p>A capstone harness that turns &ldquo;our end-to-end tests are flaky&rdquo; into a measured number &mdash; then moves that number from 50% to 0%.</p>
           <div class="case-block">
-            <h5>What I built</h5>
+            <h3>What I built</h3>
             <ul><li>An instrumented application under test with failure modes built in: deferred rendering, a hydration window, cookie auth, per-user state, and latency and partial-failure controls.</li><li>Two harnesses over one workload &mdash; a fixed-sleep baseline and an auto-waiting candidate &mdash; plus a one-switch isolation layer, so the comparison isolates one variable at a time.</li><li>Three controlled conditions separating the effect of better synchronisation from the effect of state isolation.</li><li>Five negative tests (intermittent failure, shared auth, stripped evidence, telemetry gap, partial failure) and a recovery campaign.</li><li>A diagnosis rubric with five observable criteria and named anchors, run in Terraform on AWS: Fargate tasks pinned to a frozen envelope, S3 for bundles, FIS for platform-level faults.</li></ul>
           </div>
           <div class="metrics"><div class="metric"><b>50&rarr;0%</b><small>flaky tests</small></div><div class="metric"><b>8</b><small>reps per condition</small></div><div class="metric"><b>100&rarr;0%</b><small>run failures</small></div></div>
           <div class="case-block">
-            <h5>Stack</h5>
+            <h3>Stack</h3>
             <div class="tags"><span class="tag hot">Node.js</span><span class="tag hot">Playwright</span><span class="tag">Selenium</span><span class="tag">AWS</span><span class="tag">Terraform</span></div>
           </div>
           <p style="font-size:13px;color:var(--muted);margin-top:14px;border-left:2px solid rgba(245,158,11,.5);padding-left:12px">Measured at reduced scale on Chromium. The three-engine CI campaign is configured, but the full KPI contract is only partly validated &mdash; the numbers above are what the evidence supports, not the target.</p>
@@ -117,15 +120,15 @@
         <div class="case-media blank reveal"><span>NX</span><span class="badge">NexusFlow &middot; 2026</span></div>
         <div class="reveal" data-d="1">
           <div class="case-meta"><span class="status wip">In development</span><span class="mono">2026</span></div>
-          <h3>NexusFlow</h3>
+          <h2>NexusFlow</h2>
           <p>A visual, no-code platform for building IoT data pipelines: connect sensor sources, maths, conditions and alert actions on a canvas instead of hardcoding rules in the backend.</p>
           <div class="case-block">
-            <h5>What I built</h5>
+            <h3>What I built</h3>
             <ul><li>A node-based canvas where sensor sources, processing operations, threshold conditions and alert actions are wired together.</li><li>Rule changes happen in the interface rather than in a redeploy &mdash; the problem the project exists to solve.</li><li>MongoDB time-series collections for high-frequency telemetry, with RxJS streams for rule evaluation.</li><li>Moving averages, mathematical operations and threshold conditions as first-class nodes on the canvas.</li></ul>
           </div>
           <div class="metrics"><div class="metric"><b>0</b><small>code changes per rule</small></div><div class="metric"><b>TS</b><small>time-series store</small></div><div class="metric"><b>Live</b><small>telemetry view</small></div></div>
           <div class="case-block">
-            <h5>Stack</h5>
+            <h3>Stack</h3>
             <div class="tags"><span class="tag hot">React</span><span class="tag hot">React Flow</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">RxJS</span></div>
           </div>
           
@@ -139,15 +142,15 @@
         <div class="case-media blank reveal"><span>HT</span><span class="badge">Home Tutor Finder &middot; 2025</span></div>
         <div class="reveal" data-d="1">
           <div class="case-meta"><span class="status ">Complete</span><span class="mono">2025</span></div>
-          <h3>Home Tutor Finder</h3>
+          <h2>Home Tutor Finder</h2>
           <p>A Spring Boot and MySQL backend connecting students with home tutors: tutors register, students enrol, and search returns the right match quickly.</p>
           <div class="case-block">
-            <h5>What I built</h5>
+            <h3>What I built</h3>
             <ul><li>RESTful backend services for tutor registration, student enrolment and tutor search.</li><li>A relational MySQL schema designed around how students and tutors actually relate to each other.</li><li>REST APIs for user management, tutor operations and application data retrieval.</li><li>SQL queries for CRUD operations and database-driven search.</li><li>Improved query and retrieval behaviour so tutor search stays responsive as records grow.</li></ul>
           </div>
           <div class="metrics"><div class="metric"><b>4</b><small>REST resources</small></div><div class="metric"><b>CRUD</b><small>full coverage</small></div><div class="metric"><b>1</b><small>relational schema</small></div></div>
           <div class="case-block">
-            <h5>Stack</h5>
+            <h3>Stack</h3>
             <div class="tags"><span class="tag hot">Java</span><span class="tag hot">Spring Boot</span><span class="tag">MySQL</span><span class="tag">REST API</span></div>
           </div>
           
@@ -164,22 +167,22 @@
       </div>
       <div class="side-scroll">
         <article class="side-card reveal">
-          <h4>shaRPoint (first build)</h4>
+          <h3>shaRPoint (first build)</h3>
           <p>A React and Firebase version of the student platform &mdash; real-time chat, authentication and gamification. Superseded by the Supabase rebuild.</p>
           <div class="tags"><span class="tag">React</span><span class="tag">Firebase</span></div>
         </article>
         <article class="side-card reveal" data-d="1">
-          <h4>Home Tutor Finder</h4>
+          <h3>Home Tutor Finder</h3>
           <p>Spring Boot and MySQL REST backend for tutor registration, student enrolment and search.</p>
           <div class="tags"><span class="tag">Java</span><span class="tag">MySQL</span></div>
         </article>
         <article class="side-card reveal" data-d="2">
-          <h4>NexusFlow</h4>
+          <h3>NexusFlow</h3>
           <p>Visual IoT pipeline builder &mdash; drag sensor sources and rules onto a canvas instead of redeploying code.</p>
           <div class="tags"><span class="tag">React Flow</span><span class="tag">RxJS</span></div>
         </article>
         <article class="side-card reveal" data-d="3">
-          <h4>Test harness work</h4>
+          <h3>Test harness work</h3>
           <p>Playwright and Selenium harnesses, negative tests and a diagnosis rubric for flaky end-to-end runs.</p>
           <div class="tags"><span class="tag">Playwright</span><span class="tag">AWS</span></div>
         </article>
