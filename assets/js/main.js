@@ -76,6 +76,52 @@
     counters.forEach(function (c) { co.observe(c); });
   }
 
+  var form = document.getElementById('contactForm');
+  if (form) {
+    var status = document.getElementById('cf-status');
+    var rules = [
+      { id: 'cf-name', err: 'cf-name-err', msg: 'Please enter your name.',
+        ok: function (v) { return v.trim().length >= 2; } },
+      { id: 'cf-email', err: 'cf-email-err', msg: 'Please enter a valid email address.',
+        ok: function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); } },
+      { id: 'cf-msg', err: 'cf-msg-err', msg: 'Please write at least a sentence.',
+        ok: function (v) { return v.trim().length >= 10; } }
+    ];
+    rules.forEach(function (r) {
+      var input = document.getElementById(r.id);
+      if (input) input.addEventListener('input', function () {
+        this.setAttribute('aria-invalid', 'false');
+        document.getElementById(r.err).textContent = '';
+        status.textContent = '';
+      });
+    });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var allGood = true, firstBad = null;
+      rules.forEach(function (r) {
+        var input = document.getElementById(r.id);
+        var good = r.ok(input.value);
+        input.setAttribute('aria-invalid', good ? 'false' : 'true');
+        document.getElementById(r.err).textContent = good ? '' : r.msg;
+        if (!good) { allGood = false; if (!firstBad) firstBad = input; }
+      });
+      if (!allGood) {
+        status.textContent = 'Please fix the highlighted fields.';
+        if (firstBad) firstBad.focus();
+        return;
+      }
+      var name = document.getElementById('cf-name').value.trim();
+      var email = document.getElementById('cf-email').value.trim();
+      var role = document.getElementById('cf-role').value.trim();
+      var msg = document.getElementById('cf-msg').value.trim();
+      var subject = 'Portfolio enquiry from ' + name;
+      var body = 'Name: ' + name + '\nEmail: ' + email + (role ? '\nRole / company: ' + role : '') + '\n\n' + msg;
+      window.location.href = 'mailto:revanthofficial21@gmail.com?subject=' +
+        encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      status.textContent = 'Opening your email app with the message filled in.';
+    });
+  }
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();

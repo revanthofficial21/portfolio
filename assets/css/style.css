@@ -421,6 +421,7 @@ section[id]{scroll-margin-top:92px}
   border:1px solid var(--line);font-size:13.5px;color:#D3DEEE;
   transition:.3s var(--ease);
 }
+.chip.core{background:rgba(76,111,255,.16);border-color:rgba(76,111,255,.45);color:#fff}
 .chip:hover{background:rgba(76,111,255,.18);border-color:rgba(76,111,255,.5);color:#fff;transform:translateY(-2px)}
 
 /* ---------- contact ---------- */
@@ -439,6 +440,21 @@ section[id]{scroll-margin-top:92px}
 .contact-row .ic svg{width:16px;height:16px}
 .contact-row small{display:block;font-family:var(--font-mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .contact-row strong{font-size:14px;font-weight:600;word-break:break-word}
+
+/* ---------- contact form ---------- */
+.contact-form{max-width:660px;margin:0 auto;display:grid;gap:16px;text-align:left}
+.field{display:grid;gap:7px}
+.field label{font-size:13px;font-weight:600;color:#C7D6EE}
+.field .opt{color:var(--muted);font-weight:400}
+.field input,.field textarea{width:100%;padding:12px 14px;border-radius:12px;background:rgba(148,163,184,.06);
+  border:1px solid var(--line-2);color:var(--text);font:inherit;font-size:14.5px;
+  transition:border-color .25s,background .25s}
+.field input:focus,.field textarea:focus{outline:none;border-color:rgba(76,111,255,.7);background:rgba(76,111,255,.08)}
+.field input[aria-invalid="true"],.field textarea[aria-invalid="true"]{border-color:#F87171}
+.field-error{font-size:12px;color:#FCA5A5}
+.field textarea{resize:vertical;min-height:120px}
+.form-foot{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px}
+.form-note{font-size:13px;color:var(--muted);margin:0}
 
 /* ---------- CTA ---------- */
 .cta{
@@ -463,6 +479,12 @@ section[id]{scroll-margin-top:92px}
 .footer-links a:hover{color:#9DB4FF}
 
 a:focus-visible,button:focus-visible,.btn:focus-visible{outline:2px solid #8FA9FF;outline-offset:3px;border-radius:10px}
+
+/* ---------- hero avatar ---------- */
+.hero-avatar{width:84px;height:84px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;
+  background:linear-gradient(140deg,#4C6FFF,#8B5CF6);color:#fff;font-family:var(--font-display);
+  font-weight:800;font-size:24px;letter-spacing:-.02em;
+  box-shadow:0 0 0 1px rgba(255,255,255,.16),0 0 0 6px rgba(76,111,255,.10),0 16px 40px rgba(76,111,255,.32)}
 
 /* ---------- utilities ---------- */
 .skip{position:absolute;left:-9999px;top:0;z-index:120;padding:12px 20px;background:var(--blue);color:#fff;
