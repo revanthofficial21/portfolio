@@ -3,6 +3,8 @@
 Personal portfolio for a software engineer working across backend, full-stack and product engineering.
 Hand-written HTML, CSS and vanilla JavaScript — no framework, no build step, no dependencies.
 
+Photo-led dark blue design: hero with portrait, stat strip, featured project cards, timeline and certificates panel, and a validated contact form.
+
 ## Pages
 
 | File | Contents |

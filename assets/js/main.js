@@ -46,34 +46,10 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
       });
-    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    }, { threshold: 0.08, rootMargin: '0px 0px -5% 0px' });
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('in'); });
-  }
-
-  var counters = document.querySelectorAll('[data-count]');
-  if (counters.length && 'IntersectionObserver' in window) {
-    var co = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        var el = en.target;
-        var end = parseFloat(el.getAttribute('data-count'));
-        var dec = parseInt(el.getAttribute('data-dec') || '0', 10);
-        var suffix = el.getAttribute('data-suffix') || '';
-        var start = performance.now(), dur = 900;
-        function step(now) {
-          var p = Math.min((now - start) / dur, 1);
-          var eased = 1 - Math.pow(1 - p, 3);
-          el.textContent = (end * eased).toFixed(dec) + suffix;
-          if (p < 1) requestAnimationFrame(step);
-          else el.textContent = end.toFixed(dec) + suffix;
-        }
-        requestAnimationFrame(step);
-        co.unobserve(el);
-      });
-    }, { threshold: 0.4 });
-    counters.forEach(function (c) { co.observe(c); });
   }
 
   var form = document.getElementById('contactForm');
@@ -112,10 +88,9 @@
       }
       var name = document.getElementById('cf-name').value.trim();
       var email = document.getElementById('cf-email').value.trim();
-      var role = document.getElementById('cf-role').value.trim();
       var msg = document.getElementById('cf-msg').value.trim();
       var subject = 'Portfolio enquiry from ' + name;
-      var body = 'Name: ' + name + '\nEmail: ' + email + (role ? '\nRole / company: ' + role : '') + '\n\n' + msg;
+      var body = 'Name: ' + name + '\nEmail: ' + email + '\n\n' + msg;
       window.location.href = 'mailto:revanthofficial21@gmail.com?subject=' +
         encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
       status.textContent = 'Opening your email app with the message filled in.';
