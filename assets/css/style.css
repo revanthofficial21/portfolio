@@ -249,6 +249,8 @@ p{margin:0 0 1em}
 }
 .quote-card svg{flex:none;width:22px;height:22px;color:var(--sky)}
 
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,52px);align-items:start}
+
 /* ---------- skills ---------- */
 .skill-card{padding:15px 16px;display:flex;flex-direction:column;gap:7px}
 .skill-ic{
@@ -422,7 +424,7 @@ p{margin:0 0 1em}
 
 .contact-art{position:relative;padding-top:62px}
 .contact-art .script{position:absolute;right:2px;top:0;text-align:center;opacity:.95;font-size:clamp(1.3rem,2.2vw,1.85rem)}
-@media (max-width:980px){.contact-art .script{position:static;margin-top:14px;transform:none}}
+@media (max-width:980px){.contact-art{padding-top:0}.contact-art .script{position:static;display:block;text-align:center;margin:0 0 12px;transform:none}}
 
 /* ---------- CTA ---------- */
 .cta{
@@ -474,7 +476,7 @@ a:focus-visible,button:focus-visible,.btn:focus-visible{outline:2px solid #93C5F
   .skill-grid-3{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:980px){
-  .hero-grid,.about-grid,.case,.exp-grid,.contact-grid,.skills-layout{grid-template-columns:1fr}
+  .hero-grid,.about-grid,.case,.exp-grid,.contact-grid,.skills-layout,.two-col{grid-template-columns:1fr}
   .skills-art{order:-1}
   .skills-art svg{max-width:300px}
   .hero-photo{order:-1;min-height:300px}
@@ -495,8 +497,8 @@ a:focus-visible,button:focus-visible,.btn:focus-visible{outline:2px solid #93C5F
   .only-mobile{display:block}
   .nav-cta{display:none}
   .burger{display:block;margin-left:auto}
-  .grid-3,.grid-2,.proj-grid,.info-cards{grid-template-columns:1fr}
-  .proj-grid{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.info-cards{grid-template-columns:1fr}
+  .proj-grid,.proj-grid.cols-3{grid-template-columns:1fr 1fr}
   .metrics{grid-template-columns:1fr 1fr}
   .hero-photo .script{display:none}
 }
@@ -505,6 +507,8 @@ a:focus-visible,button:focus-visible,.btn:focus-visible{outline:2px solid #93C5F
   .hero-photo{min-height:auto;padding:8px 0 4px}
   .hero-photo .ring{inset:8%}
 }
-@media (max-width:480px){
-  .proj-grid{grid-template-columns:1fr}
+@media (max-width:560px){
+  .proj-grid,.proj-grid.cols-3{grid-template-columns:1fr}
+  .skill-grid-2{grid-template-columns:1fr}
+  .metrics{grid-template-columns:1fr 1fr}
 }
